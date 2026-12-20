@@ -1,0 +1,104 @@
+content:
+  - name: home
+    label: Home
+    type: file
+    path: content/_index.md
+    fields:
+      - name: title
+        type: string
+      - name: description
+        type: string
+      - name: layout
+        type: string
+      - name: body
+        type: rich-text
+        options:
+          preserve: [hugo-shortcodes]
+
+  - name: about
+    label: About
+    type: file
+    path: content/about.md
+    fields:
+      - name: title
+        type: string
+      - name: description
+        type: string
+      - name: toc
+        type: boolean
+      - name: comments
+        type: boolean
+      - name: body
+        type: rich-text
+        options:
+          preserve: [hugo-shortcodes]
+
+  - name: contact
+    label: Contact
+    type: file
+    path: content/contact.md
+    fields:
+      - name: title
+        type: string
+      - name: description
+        type: string
+      - name: toc
+        type: boolean
+      - name: body
+        type: rich-text
+        options:
+          preserve: [hugo-shortcodes]
+
+  - name: blog
+    label: Blog
+    type: collection
+    path: content/blog
+    filename: "{primary}/index.md"
+    fields:
+      - name: title
+        type: string
+      - name: date
+        type: date
+      - name: description
+        type: string
+      - name: author
+        type: string
+      - name: location
+        type: string
+      - name: tags
+        type: string
+        list: true
+      - name: categories
+        type: string
+        list: true
+      - name: draft
+        type: boolean
+      - name: sidebar
+        type: object
+        fields:
+          - name: hide
+            type: boolean
+      - name: body
+        type: rich-text
+        options:
+          preserve: [hugo-shortcodes]
+
+  - name: docs
+    label: Docs
+    type: collection
+    path: content/docs
+
+  - name: cv
+    label: CV
+    type: file
+    path: content/cv/_index.md
+
+  - name: projects
+    label: Projects
+    type: collection
+    path: content/projects
+
+  - name: promotor
+    label: Promotor
+    type: collection
+    path: content/promotor
